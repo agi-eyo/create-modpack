@@ -1,0 +1,46 @@
+# Modded (NeoForge) Create Aeronautics server.
+# Lives alongside your Paper server: different port, different data folder.
+#
+# Mods come from the packwiz pack on GitHub. Every container start re-syncs
+# the mods folder to match the pack (adds, updates, and removes mods).
+#
+# To change mods:  edit the pack, push to GitHub, then:  docker compose restart
+
+services:
+  mc-modded:
+    image: itzg/minecraft-server:java21
+    container_name: mc-aeronautics
+    restart: unless-stopped
+    tty: true
+    stdin_open: true
+    ports:
+      - "25566:25565"   # Paper keeps 25565. Change the left side if 25566 is taken.
+    environment:
+      EULA: "TRUE"
+      TYPE: "NEOFORGE"
+      VERSION: "1.21.1"
+      # Keep identical to the pack's NeoForge version (setup-pack.sh).
+      NEOFORGE_VERSION: "21.1.228"
+
+      # Pack source (your GitHub repo).
+      PACKWIZ_URL: "https://raw.githubusercontent.com/agi-eyo/create-modpack/main/pack.toml"
+
+      # 6-8 GB suits Create + Aeronautics with a few addons.
+      MEMORY: "6G"
+      USE_AIKAR_FLAGS: "true"
+
+      MOTD: "Aeronautics SMP"
+      MAX_PLAYERS: "10"
+      DIFFICULTY: "normal"
+      VIEW_DISTANCE: "10"
+      SIMULATION_DISTANCE: "8"
+
+      # Whitelist so only your friends can join. Add names here, comma separated.
+      ENABLE_WHITELIST: "true"
+      WHITELIST: "YourName,Friend1,Friend2"
+      OPS: "YourName"
+      # Reapply the lists above on every start.
+      EXISTING_WHITELIST_FILE: "SYNCHRONIZE"
+      EXISTING_OPS_FILE: "SYNCHRONIZE"
+    volumes:
+      - ./data:/data
