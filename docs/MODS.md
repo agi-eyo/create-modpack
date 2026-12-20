@@ -17,6 +17,7 @@ Run `packwiz list` for the exact current list. Update this file when you add mod
 | FerriteCore | 7.0.3 | both | Lower memory use. |
 | ModernFix | 5.28.0 | both | Faster startup, less memory. |
 | spark | 1.10.124 | both | Profiler for finding lag. |
+| Distant Horizons | 3.4.1 | both | Distant terrain (LODs). On the server it generates and sends LODs to players. May glitch on moving contraptions. |
 
 ## Server only
 | Mod | Version | Side | Why |
@@ -28,7 +29,6 @@ Run `packwiz list` for the exact current list. Update this file when you add mod
 |---|---|---|---|
 | Sodium | 0.8.13 | client | Rendering performance. Pinned: 0.8.14+ needs NeoForge 21.1.262+ and a newer Veil than Sable/Aeronautics bundle. Embeddium is blocked by Veil. |
 | ImmediatelyFast | 1.6.15 | client | Faster GUI and entity rendering. |
-| Distant Horizons | 3.4.1 | client | Distant terrain (LODs). May glitch on moving contraptions. |
 
 ## Planned / optional
 See the optional QOL list in README.md section 3. Move mods into the table
