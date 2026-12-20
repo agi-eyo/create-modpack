@@ -10,6 +10,14 @@ Run `packwiz list` for the exact current list. Update this file when you add mod
 | Sable | 2.0.6 | both | Physics engine used by Aeronautics. |
 | Create Aeronautics (bundled) | 1.3.3 | both | Airships, planes, and vehicles. |
 
+## Performance (optional on the client, installed everywhere)
+| Mod | Version | Side | Why |
+|---|---|---|---|
+| Lithium | 0.15.4 | both | Game logic and tick optimizations. |
+| FerriteCore | 7.0.3 | both | Lower memory use. |
+| ModernFix | 5.28.0 | both | Faster startup, less memory. |
+| spark | 1.10.124 | both | Profiler for finding lag. |
+
 ## Planned / optional
 See the optional QOL list in README.md section 3. Move mods into the table
 above as they are added.
