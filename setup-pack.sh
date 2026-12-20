@@ -6,9 +6,9 @@ set -euo pipefail
 PACK_NAME="Aeronautics SMP"
 AUTHOR="Enzo"
 MC_VERSION="1.21.1"
-# Aeronautics asks for NeoForge 21.1.228 or newer. Keep this identical to
+# Aeronautics asks for NeoForge 21.1.247 or newer. Keep this identical to
 # NEOFORGE_VERSION in server/docker-compose.yml.
-NEOFORGE_VERSION="21.1.228"
+NEOFORGE_VERSION="21.1.247"
 
 if ! command -v packwiz >/dev/null; then
   echo "packwiz not found. Install it first: go install github.com/packwiz/packwiz@latest" >&2

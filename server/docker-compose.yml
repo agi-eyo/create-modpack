@@ -20,7 +20,7 @@ services:
       TYPE: "NEOFORGE"
       VERSION: "1.21.1"
       # Keep identical to the pack's NeoForge version (setup-pack.sh).
-      NEOFORGE_VERSION: "21.1.228"
+      NEOFORGE_VERSION: "21.1.247"
 
       # Pack source (your GitHub repo).
       PACKWIZ_URL: "https://raw.githubusercontent.com/agi-eyo/create-modpack/main/pack.toml"
