@@ -1,0 +1,9 @@
+# Repo files that are not part of the pack. Only mods/ and config belong in the index.
+.git/
+.gitignore
+.packwizignore
+README.md
+HANDOFF.md
+setup-pack.sh
+docs/
+server/
