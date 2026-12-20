@@ -18,11 +18,15 @@ Run `packwiz list` for the exact current list. Update this file when you add mod
 | ModernFix | 5.28.0 | both | Faster startup, less memory. |
 | spark | 1.10.124 | both | Profiler for finding lag. |
 
+## Server only
+| Mod | Version | Side | Why |
+|---|---|---|---|
+| Chunky | 1.4.23 | server | World pre-generation (/chunky). Clients do not download it. |
+
 ## Client only
 | Mod | Version | Side | Why |
 |---|---|---|---|
 | Sodium | 0.8.13 | client | Rendering performance. Pinned: 0.8.14+ needs NeoForge 21.1.262+ and a newer Veil than Sable/Aeronautics bundle. Embeddium is blocked by Veil. |
-
 | ImmediatelyFast | 1.6.15 | client | Faster GUI and entity rendering. |
 | Distant Horizons | 3.4.1 | client | Distant terrain (LODs). May glitch on moving contraptions. |
 
