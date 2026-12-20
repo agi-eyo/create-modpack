@@ -18,6 +18,11 @@ Run `packwiz list` for the exact current list. Update this file when you add mod
 | ModernFix | 5.28.0 | both | Faster startup, less memory. |
 | spark | 1.10.124 | both | Profiler for finding lag. |
 
+## Client only
+| Mod | Version | Side | Why |
+|---|---|---|---|
+| Sodium | 0.8.13 | client | Rendering performance. Pinned: 0.8.14+ needs NeoForge 21.1.262+ and a newer Veil than Sable/Aeronautics bundle. Embeddium is blocked by Veil. |
+
 ## Planned / optional
 See the optional QOL list in README.md section 3. Move mods into the table
 above as they are added.
